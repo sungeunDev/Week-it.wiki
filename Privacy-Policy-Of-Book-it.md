@@ -55,6 +55,15 @@ This Service may contain links to other sites. If you click on a third-party lin
 
 These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
 
+**Procedure and method of delete of user information**
+
+These services will be destroyed without delay if there is a user's request to cancel the service, etc.
+User information recorded and stored in electronic file format is destroyed so that the record cannot be reproduced.
+
+> Information on how to resign
+> - Profile tab > Edit Profile > Overcrowded membership cancellation function.
+> - If there is a problem with the withdrawal request error, please send the account you wish to withdraw from by email to studiobustle.best@gmail.com and we will process the withdrawal after confirmation.
+
 **Changes to This Privacy Policy**
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
